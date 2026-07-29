@@ -51,7 +51,7 @@ written is still readable.
 
 ## Transcription
 
-Built in, on-device, automatic. The default engine is **Parakeet TDT 0.6B v2**
+Built in, on-device, automatic. The default engine is **Parakeet TDT 0.6B v3**
 (English) via [FluidAudio](https://github.com/FluidInference/FluidAudio)'s
 Core ML port — roughly 20 seconds per hour of audio on Apple Silicon. Models
 (~600 MB) download once on first transcription; `quill doctor` tells you
